@@ -12,15 +12,14 @@
   -4- 规范的编码风格.
 
 ##2.数据类型
-KLite提供以下4种内核对象:
+> KLite提供以下4种内核对象:
 
-kthread_t    	线程标识符
+> kthread_t    	线程标识符
 
-kmutex_t	互斥锁标识符
+> kmutex_t	互斥锁标识符
 
-kevent_t	事件标识符
-
-ksem_t	信号量标识符
+> kevent_t	事件标识符
+> ksem_t	信号量标识符
 
 ##3.API参考
 ###3.1 内核相关
